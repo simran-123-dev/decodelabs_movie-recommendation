@@ -1,0 +1,124 @@
+Movie,Genre,Language,Mood,Rating,Year,Duration,Description
+The Dark Knight,Action,English,Serious,9.0,2008,152 min,A masked hero battles chaos in Gotham while facing a brilliant criminal mastermind.
+Mad Max Fury Road,Action,English,Exciting,8.1,2015,120 min,A fearless warrior and a drifter race across a desert world in a high-energy chase.
+John Wick,Action,English,Exciting,7.4,2014,101 min,A retired assassin returns to the underworld after a personal loss.
+Top Gun Maverick,Action,English,Exciting,8.2,2022,130 min,A skilled pilot trains a new team for a dangerous aerial mission.
+Gladiator,Action,English,Serious,8.5,2000,155 min,A betrayed Roman general fights for honor and justice inside the arena.
+Black Panther,Action,English,Motivational,7.3,2018,134 min,A young king protects his nation while discovering the meaning of leadership.
+Mission Impossible Fallout,Action,English,Exciting,7.7,2018,147 min,A spy races against time after a mission turns dangerously complicated.
+The Batman,Action,English,Serious,7.8,2022,176 min,A detective-like hero investigates corruption while protecting a dark city.
+Extraction,Action,English,Serious,6.8,2020,117 min,A fearless mercenary attempts a dangerous rescue mission in hostile territory.
+Wonder Woman,Action,English,Motivational,7.3,2017,141 min,A warrior discovers her courage while fighting to protect humanity.
+RRR,Action,Telugu,Exciting,7.8,2022,182 min,Two brave revolutionaries form a powerful bond during a fight against oppression.
+Baahubali The Beginning,Action,Telugu,Exciting,8.0,2015,159 min,A young warrior discovers his royal past and a kingdom's hidden truth.
+Baahubali The Conclusion,Action,Telugu,Serious,8.2,2017,167 min,A legendary hero's story unfolds through loyalty betrayal and justice.
+Vikram,Action,Tamil,Exciting,8.3,2022,175 min,A black-ops commander hunts a dangerous crime network with explosive force.
+Jawan,Action,Hindi,Exciting,7.0,2023,169 min,A determined fighter takes bold action against corruption and injustice.
+War,Action,Hindi,Exciting,6.5,2019,154 min,An elite soldier tracks his former mentor in a stylish action thriller.
+Pathaan,Action,Hindi,Exciting,5.8,2023,146 min,A patriotic agent returns to stop a large-scale threat.
+Singham,Action,Hindi,Motivational,6.8,2011,143 min,A fearless police officer stands against crime and political pressure.
+Dangal,Drama,Hindi,Motivational,8.3,2016,161 min,A father trains his daughters to become champion wrestlers against all odds.
+Taare Zameen Par,Drama,Hindi,Emotional,8.3,2007,165 min,A caring teacher helps a child discover confidence and creativity.
+12th Fail,Drama,Hindi,Motivational,9.0,2023,147 min,A student from a small town refuses to give up on his civil service dream.
+Swades,Drama,Hindi,Thoughtful,8.2,2004,189 min,A scientist returns home and rediscovers responsibility toward his village.
+The Pursuit of Happyness,Drama,English,Motivational,8.0,2006,117 min,A struggling father fights poverty while protecting his son's hope.
+Forrest Gump,Drama,English,Emotional,8.8,1994,142 min,A kind-hearted man experiences extraordinary moments across modern history.
+The Shawshank Redemption,Drama,English,Motivational,9.3,1994,142 min,A banker builds hope and friendship while living through years in prison.
+A Beautiful Mind,Drama,English,Thoughtful,8.2,2001,135 min,A brilliant mathematician battles personal challenges while changing his field.
+The Social Network,Drama,English,Serious,7.8,2010,120 min,Ambition friendship and conflict shape the rise of a world-changing platform.
+Good Will Hunting,Drama,English,Emotional,8.3,1997,126 min,A gifted young man learns to trust himself and accept support.
+Queen,Drama,Hindi,Happy,8.1,2013,146 min,A shy woman travels alone and discovers independence after heartbreak.
+English Vinglish,Drama,Hindi,Motivational,7.8,2012,134 min,A homemaker rebuilds her confidence while learning a new language.
+Zindagi Na Milegi Dobara,Drama,Hindi,Happy,8.2,2011,155 min,Three friends travel through Spain and rediscover friendship and courage.
+Little Women,Drama,English,Emotional,7.8,2019,135 min,Four sisters grow through love ambition and family changes.
+Interstellar,Sci-Fi,English,Thoughtful,8.7,2014,169 min,A team travels through space to find humanity a new future.
+Inception,Sci-Fi,English,Exciting,8.8,2010,148 min,A thief enters dreams to perform a risky mind-bending mission.
+The Martian,Sci-Fi,English,Motivational,8.0,2015,144 min,An astronaut uses science and humor to survive alone on Mars.
+Avatar,Sci-Fi,English,Exciting,7.9,2009,162 min,A former soldier enters a stunning alien world and questions his mission.
+Arrival,Sci-Fi,English,Thoughtful,7.9,2016,116 min,A linguist works to understand mysterious visitors from beyond Earth.
+Gravity,Sci-Fi,English,Serious,7.7,2013,91 min,Two astronauts struggle to survive after disaster strikes in orbit.
+Dune,Sci-Fi,English,Serious,8.0,2021,155 min,A young heir faces destiny on a harsh planet with powerful resources.
+Blade Runner 2049,Sci-Fi,English,Thoughtful,8.0,2017,164 min,A futuristic officer uncovers a secret that could change society.
+Edge of Tomorrow,Sci-Fi,English,Exciting,7.9,2014,113 min,A soldier relives the same battle while learning how to win.
+Everything Everywhere All at Once,Sci-Fi,English,Funny,7.8,2022,139 min,A tired laundromat owner enters a wild multiverse adventure.
+Koi Mil Gaya,Sci-Fi,Hindi,Emotional,7.1,2003,171 min,A gentle young man forms a life-changing friendship with an alien visitor.
+Robot,Sci-Fi,Tamil,Exciting,7.1,2010,174 min,A scientist's powerful robot begins to challenge human control.
+Titanic,Romance,English,Romantic,7.9,1997,195 min,A young couple falls in love aboard a famous ship headed for tragedy.
+The Notebook,Romance,English,Romantic,7.8,2004,123 min,A lifelong love story unfolds through memory devotion and time.
+La La Land,Romance,English,Happy,8.0,2016,128 min,Two artists chase dreams and love in a musical Los Angeles.
+Pride and Prejudice,Romance,English,Thoughtful,7.8,2005,129 min,A sharp young woman navigates love class and first impressions.
+Before Sunrise,Romance,English,Romantic,8.1,1995,101 min,Two travelers share a deep connection during one night in Vienna.
+Me Before You,Romance,English,Emotional,7.4,2016,110 min,A cheerful caregiver changes the life of a man facing difficult choices.
+Your Name,Romance,Japanese,Emotional,8.4,2016,106 min,Two teenagers mysteriously connected by dreams search for each other.
+Weathering With You,Romance,Japanese,Emotional,7.5,2019,112 min,A runaway boy meets a girl with a magical connection to weather.
+Jab We Met,Romance,Hindi,Romantic,7.9,2007,138 min,A heartbroken businessman meets a lively woman on a memorable journey.
+Yeh Jawaani Hai Deewani,Romance,Hindi,Romantic,7.2,2013,160 min,Friends reunite through travel love dreams and changing priorities.
+Sita Ramam,Romance,Telugu,Emotional,8.5,2022,163 min,A touching love story unfolds through letters secrets and sacrifice.
+96,Romance,Tamil,Emotional,8.5,2018,158 min,Two former classmates reconnect and reflect on unfinished love.
+3 Idiots,Comedy,Hindi,Funny,8.4,2009,170 min,Three students challenge academic pressure with humor friendship and heart.
+Hera Pheri,Comedy,Hindi,Funny,8.2,2000,156 min,Three broke men get pulled into a chaotic plan for quick money.
+Munna Bhai MBBS,Comedy,Hindi,Happy,8.1,2003,156 min,A lovable gangster enters medical college and spreads kindness.
+Chhichhore,Comedy,Hindi,Motivational,8.3,2019,143 min,College friends reunite to teach an important lesson about failure.
+Andaz Apna Apna,Comedy,Hindi,Funny,8.0,1994,160 min,Two dreamers compete for love and money in a classic comic ride.
+Free Guy,Comedy,English,Funny,7.1,2021,115 min,A video game character discovers free will inside a colorful digital world.
+The Mask,Comedy,English,Funny,6.9,1994,101 min,A shy bank clerk becomes wildly confident with a magical mask.
+Home Alone,Comedy,English,Funny,7.7,1990,103 min,A clever child protects his house from two clumsy burglars.
+Jumanji Welcome to the Jungle,Comedy,English,Exciting,6.9,2017,119 min,Four teens are pulled into a dangerous game world full of surprises.
+Paddington 2,Comedy,English,Happy,7.8,2017,103 min,A kind bear brings joy while trying to clear his name.
+Superbad,Comedy,English,Funny,7.6,2007,113 min,Two high school friends face a chaotic night before graduation.
+PK,Comedy,Hindi,Thoughtful,8.1,2014,153 min,A curious outsider questions social habits faith and human behavior.
+Jumanji,Adventure,English,Exciting,7.1,1995,104 min,A magical board game unleashes jungle dangers into the real world.
+Life of Pi,Adventure,English,Thoughtful,7.9,2012,127 min,A young survivor shares an unforgettable journey across the ocean.
+The Lord of the Rings,Adventure,English,Exciting,8.8,2001,178 min,A young hobbit begins a legendary quest to save Middle-earth.
+The Hobbit,Adventure,English,Exciting,7.8,2012,169 min,A peaceful hobbit joins dwarves on a grand treasure-seeking adventure.
+Pirates of the Caribbean,Adventure,English,Funny,8.1,2003,143 min,A witty pirate joins a thrilling search across cursed seas.
+Jurassic Park,Adventure,English,Exciting,8.2,1993,127 min,A dinosaur theme park becomes a survival adventure after systems fail.
+The Revenant,Adventure,English,Serious,8.0,2015,156 min,A frontiersman fights nature and betrayal during a harsh survival journey.
+Into the Wild,Adventure,English,Thoughtful,8.1,2007,148 min,A young man leaves comfort behind to search for freedom and meaning.
+Kantara,Adventure,Kannada,Serious,8.2,2022,148 min,A village conflict grows into a powerful story of tradition and belief.
+KGF Chapter 1,Adventure,Kannada,Exciting,8.2,2018,155 min,A determined young man rises through danger in a gold mining world.
+Moana,Animation,English,Happy,7.6,2016,107 min,A brave girl sails across the ocean to save her island.
+Frozen,Animation,English,Happy,7.4,2013,102 min,Two royal sisters learn about love courage and magical responsibility.
+Toy Story,Animation,English,Funny,8.3,1995,81 min,Toys come alive and learn the value of friendship and loyalty.
+Coco,Animation,English,Emotional,8.4,2017,105 min,A boy enters the Land of the Dead to understand family and music.
+Finding Nemo,Animation,English,Happy,8.2,2003,100 min,A worried father crosses the ocean to find his missing son.
+Up,Animation,English,Emotional,8.3,2009,96 min,An elderly dreamer and a young explorer begin a touching balloon adventure.
+Inside Out,Animation,English,Thoughtful,8.1,2015,95 min,Emotions inside a young girl's mind guide her through a big life change.
+Spider-Man Into the Spider-Verse,Animation,English,Exciting,8.4,2018,117 min,A teenager becomes Spider-Man and meets heroes from other dimensions.
+Spirited Away,Animation,Japanese,Thoughtful,8.6,2001,125 min,A young girl enters a magical world and learns courage and kindness.
+My Neighbor Totoro,Animation,Japanese,Happy,8.1,1988,86 min,Two sisters discover gentle forest spirits near their new countryside home.
+The Lion King,Animation,English,Emotional,8.5,1994,88 min,A young lion prince learns responsibility after loss and exile.
+Ratatouille,Animation,English,Happy,8.1,2007,111 min,A talented rat follows his dream of becoming a chef in Paris.
+The Conjuring,Horror,English,Serious,7.5,2013,112 min,Paranormal investigators help a family facing a terrifying haunting.
+A Quiet Place,Horror,English,Serious,7.5,2018,90 min,A family survives in silence while hunted by sound-sensitive creatures.
+Get Out,Horror,English,Thoughtful,7.8,2017,104 min,A weekend visit reveals disturbing secrets beneath polite social behavior.
+It,Horror,English,Serious,7.3,2017,135 min,A group of children confronts a shape-shifting fear from their town.
+Tumbbad,Horror,Hindi,Serious,8.2,2018,104 min,A man searches for hidden treasure tied to a terrifying ancient secret.
+Stree,Horror,Hindi,Funny,7.5,2018,128 min,A small town faces a mysterious spirit in a mix of fear and comedy.
+Bulbbul,Horror,Hindi,Thoughtful,6.5,2020,94 min,A haunting tale explores mystery power and injustice in a period setting.
+Train to Busan,Horror,Korean,Emotional,7.6,2016,118 min,Passengers fight for survival during a fast-spreading zombie outbreak.
+Parasite,Thriller,Korean,Thoughtful,8.5,2019,132 min,A poor family enters a wealthy household with darkly surprising results.
+Oldboy,Thriller,Korean,Serious,8.3,2003,120 min,A man seeks answers after being imprisoned for many years without reason.
+Drishyam,Thriller,Hindi,Serious,8.2,2015,163 min,A father uses intelligence and storytelling to protect his family.
+Andhadhun,Thriller,Hindi,Funny,8.2,2018,139 min,A pianist becomes trapped in a twisty crime story full of surprises.
+Kahaani,Thriller,Hindi,Serious,8.1,2012,122 min,A pregnant woman searches Kolkata for her missing husband.
+Ratsasan,Thriller,Tamil,Serious,8.3,2018,170 min,A police officer hunts a dangerous criminal targeting schoolgirls.
+Vikram Vedha,Thriller,Tamil,Thoughtful,8.2,2017,147 min,A cop and gangster clash through moral puzzles and sharp storytelling.
+Shutter Island,Thriller,English,Serious,8.2,2010,138 min,A marshal investigates a remote hospital and questions what is real.
+Gone Girl,Thriller,English,Serious,8.1,2014,149 min,A missing-person case exposes a marriage filled with secrets.
+Knives Out,Thriller,English,Funny,7.9,2019,130 min,A detective investigates a rich family's secrets after a suspicious death.
+Se7en,Thriller,English,Serious,8.6,1995,127 min,Two detectives track a disturbing killer with a symbolic pattern.
+The Prestige,Thriller,English,Thoughtful,8.5,2006,130 min,Two rival magicians risk everything in a battle of obsession.
+Ford v Ferrari,Biography,English,Motivational,8.1,2019,152 min,Engineers and racers work together to build a car that can beat Ferrari.
+Oppenheimer,Biography,English,Serious,8.3,2023,180 min,A brilliant physicist faces the pressure and consequences of history-changing work.
+The Imitation Game,Biography,English,Thoughtful,8.0,2014,114 min,A mathematician helps crack wartime codes while hiding personal struggles.
+MS Dhoni The Untold Story,Biography,Hindi,Motivational,7.9,2016,184 min,A small-town cricketer rises through discipline sacrifice and belief.
+Bhaag Milkha Bhaag,Biography,Hindi,Motivational,8.2,2013,186 min,An athlete overcomes trauma and hardship to become a champion runner.
+Sanju,Biography,Hindi,Emotional,7.6,2018,161 min,A film star's turbulent life is explored through fame mistakes and recovery.
+The Founder,Biography,English,Serious,7.2,2016,115 min,A salesman turns a small food business into a global brand.
+Rocketry The Nambi Effect,Biography,Hindi,Serious,8.7,2022,157 min,A scientist's achievements and hardships are shown with emotional intensity.
+Soul,Animation,English,Thoughtful,8.0,2020,100 min,A music teacher explores purpose passion and the small joys of life.
+Minari,Drama,Korean,Emotional,7.4,2020,115 min,A Korean American family builds a new life on a rural farm.
+The Lunchbox,Drama,Hindi,Emotional,7.8,2013,104 min,A mistaken lunch delivery creates a gentle connection between two lonely people.
+Barfi,Romance,Hindi,Emotional,8.1,2012,151 min,A charming young man builds relationships filled with innocence warmth and love.
+Dear Zindagi,Drama,Hindi,Thoughtful,7.4,2016,151 min,A young woman learns to understand herself through therapy and reflection.
